@@ -93,9 +93,7 @@ terraform destroy
 
 Removes every resource this configuration created, so nothing keeps billing after you're done.
 
-## Problems I ran into
 
-<!-- Fill in anything you actually hit, e.g. a stale AMI ID, a region mismatch, a key path issue -->
 
 ## Stretch goal: configure with Ansible
 
